@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/gastor-git/ai-for-developers-project-387/compare/v1.0.2...v1.0.3) (2026-08-24)
+
+
+### Bug Fixes
+
+* **ci:** заменена несуществующая модель opencode/deepseek-v4-flash-free на deepseek-v4-flash ([a9d267a](https://github.com/gastor-git/ai-for-developers-project-387/commit/a9d267a0b702460bad72d7214169a875dd42fa9c))
+
 ## [1.0.2](https://github.com/gastor-git/ai-for-developers-project-387/compare/v1.0.1...v1.0.2) (2026-08-17)
 
 
